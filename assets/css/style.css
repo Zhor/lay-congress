@@ -631,6 +631,7 @@ h1, h2, h3, h4 {
 }
 .tl-item__year span { font-size: .55em; color: var(--teal); font-weight: 600; letter-spacing: 0; }
 .tl-item__body p { color: var(--muted); font-size: .97rem; }
+.tl-item__body p + p { margin-top: 12px; }
 
 .tl-item__quote {
   margin-top: 18px;
